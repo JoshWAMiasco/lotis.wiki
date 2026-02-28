@@ -46,9 +46,5 @@ Fork this repository
 Modify or expand the project for your own needs
 Use it as a base for other IoT or agricultural automation projects
 
-🎥 Demo
-
-
-
 
 ***
